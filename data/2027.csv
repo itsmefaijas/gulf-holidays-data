@@ -1,0 +1,15 @@
+id,country,start,end,days,type,status,name_en,name_ar
+ae-2027-newyear,AE,2027-01-01,2027-01-01,1,national,fixed,New Year's Day,رأس السنة الميلادية
+om-2027-isra-1,OM,2027-01-13,2027-01-13,1,religious,announced,Al Isra Wal Miraj,الإسراء والمعراج
+om-2027-accession,OM,2027-01-14,2027-01-14,1,national,announced,Anniversary of His Majesty the Sultan's accession,ذكرى تولي جلالة السلطان مقاليد الحكم
+ae-2027-fitr,AE,2027-03-08,2027-03-11,4,religious,estimated,Eid Al Fitr,عيد الفطر
+om-2027-fitr,OM,2027-03-08,2027-03-12,5,religious,announced,Eid Al Fitr,عيد الفطر
+ae-2027-adha,AE,2027-05-15,2027-05-18,4,religious,estimated,Arafat Day and Eid Al Adha,يوم عرفة وعيد الأضحى
+om-2027-adha,OM,2027-05-16,2027-05-19,4,religious,announced,Eid Al Adha,عيد الأضحى
+ae-2027-hijri,AE,2027-06-06,2027-06-06,1,religious,estimated,Islamic New Year,رأس السنة الهجرية
+om-2027-hijri,OM,2027-06-06,2027-06-06,1,religious,announced,Islamic New Year,رأس السنة الهجرية
+ae-2027-mawlid,AE,2027-08-14,2027-08-14,1,religious,estimated,Prophet's Birthday,المولد النبوي الشريف
+om-2027-mawlid,OM,2027-08-15,2027-08-15,1,religious,announced,Prophet's Birthday,المولد النبوي الشريف
+om-2027-national,OM,2027-11-24,2027-11-25,2,national,announced,National Day,العيد الوطني
+ae-2027-national,AE,2027-12-02,2027-12-03,2,national,fixed,National Day,عيد الاتحاد
+om-2027-isra-2,OM,2027-12-26,2027-12-26,1,religious,announced,Al Isra Wal Miraj,الإسراء والمعراج

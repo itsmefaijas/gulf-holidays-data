@@ -1,0 +1,183 @@
+{
+  "year": 2027,
+  "updated": "2026-12-26",
+  "country": "OM",
+  "name": {
+    "en": "Oman",
+    "ar": "عُمان"
+  },
+  "weekend": [
+    5,
+    6
+  ],
+  "sources": {
+    "om-mol-2027": "https://www.omanobserver.om/ampArticle/1201546",
+    "ae-uae-portal": "https://u.ae/information-and-services/public-holidays-and-religious-affairs/public-holidays"
+  },
+  "holidays": [
+    {
+      "id": "om-2027-isra-1",
+      "country": "OM",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Al Isra Wal Miraj",
+        "ar": "الإسراء والمعراج"
+      }
+    },
+    {
+      "id": "om-2027-accession",
+      "country": "OM",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "type": "national",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Anniversary of His Majesty the Sultan's accession",
+        "ar": "ذكرى تولي جلالة السلطان مقاليد الحكم"
+      }
+    },
+    {
+      "id": "om-2027-fitr",
+      "country": "OM",
+      "start": "2027-03-08",
+      "end": "2027-03-12",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Eid Al Fitr",
+        "ar": "عيد الفطر"
+      }
+    },
+    {
+      "id": "om-2027-adha",
+      "country": "OM",
+      "start": "2027-05-16",
+      "end": "2027-05-19",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Eid Al Adha",
+        "ar": "عيد الأضحى"
+      }
+    },
+    {
+      "id": "om-2027-hijri",
+      "country": "OM",
+      "start": "2027-06-06",
+      "end": "2027-06-06",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "رأس السنة الهجرية"
+      }
+    },
+    {
+      "id": "om-2027-mawlid",
+      "country": "OM",
+      "start": "2027-08-15",
+      "end": "2027-08-15",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Prophet's Birthday",
+        "ar": "المولد النبوي الشريف"
+      }
+    },
+    {
+      "id": "om-2027-national",
+      "country": "OM",
+      "start": "2027-11-24",
+      "end": "2027-11-25",
+      "type": "national",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "National Day",
+        "ar": "العيد الوطني"
+      }
+    },
+    {
+      "id": "om-2027-isra-2",
+      "country": "OM",
+      "start": "2027-12-26",
+      "end": "2027-12-26",
+      "type": "religious",
+      "status": "announced",
+      "source": "om-mol-2027",
+      "name": {
+        "en": "Al Isra Wal Miraj",
+        "ar": "الإسراء والمعراج"
+      }
+    }
+  ],
+  "breaks": [
+    {
+      "start": "2027-01-13",
+      "end": "2027-01-16",
+      "days": 4,
+      "holidays": [
+        "om-2027-isra-1",
+        "om-2027-accession"
+      ]
+    },
+    {
+      "start": "2027-03-08",
+      "end": "2027-03-13",
+      "days": 6,
+      "holidays": [
+        "om-2027-fitr"
+      ]
+    },
+    {
+      "start": "2027-05-14",
+      "end": "2027-05-19",
+      "days": 6,
+      "holidays": [
+        "om-2027-adha"
+      ]
+    },
+    {
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "days": 3,
+      "holidays": [
+        "om-2027-hijri"
+      ]
+    },
+    {
+      "start": "2027-08-13",
+      "end": "2027-08-15",
+      "days": 3,
+      "holidays": [
+        "om-2027-mawlid"
+      ]
+    },
+    {
+      "start": "2027-11-24",
+      "end": "2027-11-27",
+      "days": 4,
+      "holidays": [
+        "om-2027-national"
+      ]
+    },
+    {
+      "start": "2027-12-24",
+      "end": "2027-12-26",
+      "days": 3,
+      "holidays": [
+        "om-2027-isra-2"
+      ]
+    }
+  ],
+  "daysOff": 16
+}

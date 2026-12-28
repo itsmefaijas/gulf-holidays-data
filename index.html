@@ -17,12 +17,28 @@
 <main>
 <section class="card">
   <div class="tabs" role="group" aria-label="Country"><button type="button" data-c="" aria-pressed="true">Both</button><button type="button" data-c="OM" aria-pressed="false">Oman</button><button type="button" data-c="AE" aria-pressed="false">UAE</button></div>
+  <div class="cd" id="cd" aria-live="polite"></div>
   <p class="next" id="next" aria-live="polite"></p>
   <p id="total" class="note"></p>
-  <table class="h"><thead><tr><th>Dates</th><th>Holiday</th><th>Country</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table>
+  <div class="filters"><label><input type="checkbox" id="fPast"> Show past holidays</label><label><input type="checkbox" id="fHijri" checked> Hijri dates</label><select id="fType" aria-label="Type"><option value="">All types</option><option value="national">National</option><option value="religious">Religious</option></select><select id="fStatus" aria-label="Status"><option value="">Any status</option><option value="announced">Announced</option><option value="fixed">Fixed</option><option value="estimated">Estimated</option></select></div>
+  <table class="h"><thead><tr><th>Dates</th><th>Holiday</th><th>Country</th><th>Status</th><th><span class="sr">Calendar</span></th></tr></thead><tbody id="rows"></tbody></table>
+  <div class="row acts"><button type="button" id="icsDl">Download this list as a calendar</button><label class="inl"><input type="checkbox" id="icsAlarm" checked> Remind me the day before</label><button type="button" id="print">Print</button></div>
   <p class="note"><span class="b announced">announced</span> published by the government · <span class="b fixed">fixed</span> same date every year by law · <span class="b estimated">estimated</span> worked out from the Umm al-Qura calendar; the final date depends on the moon sighting and official announcements.</p>
 </section>
-<section class="card"><h2>Download</h2><div class="row"><a class="btn" href="data/2027.json" download>JSON</a><a class="btn" href="data/2027.csv" download>CSV</a><a class="btn" href="data/2027-om.ics" download>Oman calendar (.ics)</a><a class="btn" href="data/2027-ae.ics" download>UAE calendar (.ics)</a></div><p class="note" id="src"></p></section>
+<section class="card" id="year"><h2>Year at a glance</h2><p class="muted" id="yearNote"></p><div class="months" id="months"></div><p class="legend"><span class="k om"></span> Oman <span class="k ae"></span> UAE <span class="k both"></span> Both <span class="k wk"></span> Weekend</p></section>
+<section class="card" id="plan"><h2>Long weekends and bridge days</h2>
+  <div class="row"><label class="field">Country<select id="pC"><option value="OM">Oman (weekend Fri and Sat)</option><option value="AE">UAE (weekend Sat and Sun)</option></select></label><label class="field">Days of leave I can take<select id="pL"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label></div>
+  <h3>Breaks with no leave</h3><ul id="brk" class="lst"></ul>
+  <h3>Take a few days of leave for a longer break</h3><ul id="brg" class="lst"></ul>
+  <p class="note">Based on the usual weekends. Shift workers, schools and some private companies have other days off. Estimated dates can still move.</p>
+</section>
+<section class="card" id="work"><h2>Working days calculator</h2>
+  <div class="row"><label class="field">Country<select id="wC"><option value="OM">Oman</option><option value="AE">UAE</option></select></label><label class="field">From<input type="date" id="wF" min="2027-01-01" max="2027-12-31"></label><label class="field">To<input type="date" id="wT" min="2027-01-01" max="2027-12-31"></label></div>
+  <p class="big" id="wOut" aria-live="polite"></p>
+  <div class="row"><label class="field">Add working days to the start date<input type="number" id="wN" min="0" max="200" value="10"></label><p class="big" id="wAdd" aria-live="polite"></p></div>
+</section>
+<section class="card"><h2>Download</h2><div class="row"><a class="btn" href="data/2027.json" download>JSON</a><a class="btn" href="data/2027.csv" download>CSV</a><a class="btn" href="data/2027-om.ics" download>Oman calendar (.ics)</a><a class="btn" href="data/2027-ae.ics" download>UAE calendar (.ics)</a><a class="btn" href="data/2027-om.json" download>Oman JSON with breaks</a><a class="btn" href="data/2027-ae.json" download>UAE JSON with breaks</a></div>
+<h3>Put the next holiday on your website</h3><div class="row"><label class="field">Country<select id="eC"><option value="OM">Oman</option><option value="AE">UAE</option></select></label><label class="field">Look<select id="eT"><option value="light">Light</option><option value="dark">Dark</option></select></label></div><textarea id="embed" readonly rows="3" aria-label="Embed code"></textarea><div class="row"><button type="button" id="eCopy">Copy the code</button><a class="btn" id="ePrev" target="_blank" rel="noopener">Open the widget</a></div><p class="note" id="src"></p></section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/gulf-holidays-data">Source on GitHub</a> · Data and code MIT · Always check official announcements before planning. · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="holidays.js"></script><script src="app.js"></script>

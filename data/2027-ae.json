@@ -1,0 +1,136 @@
+{
+  "year": 2027,
+  "updated": "2026-12-26",
+  "country": "AE",
+  "name": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+  },
+  "weekend": [
+    6,
+    0
+  ],
+  "sources": {
+    "om-mol-2027": "https://www.omanobserver.om/ampArticle/1201546",
+    "ae-uae-portal": "https://u.ae/information-and-services/public-holidays-and-religious-affairs/public-holidays"
+  },
+  "holidays": [
+    {
+      "id": "ae-2027-newyear",
+      "country": "AE",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "type": "national",
+      "status": "fixed",
+      "source": "ae-uae-portal",
+      "name": {
+        "en": "New Year's Day",
+        "ar": "رأس السنة الميلادية"
+      }
+    },
+    {
+      "id": "ae-2027-fitr",
+      "country": "AE",
+      "start": "2027-03-08",
+      "end": "2027-03-11",
+      "type": "religious",
+      "status": "estimated",
+      "source": "ae-uae-portal",
+      "rule": "29 Ramadan to 3 Shawwal (30 Ramadan is added if Ramadan has 30 days)",
+      "name": {
+        "en": "Eid Al Fitr",
+        "ar": "عيد الفطر"
+      }
+    },
+    {
+      "id": "ae-2027-adha",
+      "country": "AE",
+      "start": "2027-05-15",
+      "end": "2027-05-18",
+      "type": "religious",
+      "status": "estimated",
+      "source": "ae-uae-portal",
+      "rule": "9 to 12 Dhu al-Hijjah",
+      "name": {
+        "en": "Arafat Day and Eid Al Adha",
+        "ar": "يوم عرفة وعيد الأضحى"
+      }
+    },
+    {
+      "id": "ae-2027-hijri",
+      "country": "AE",
+      "start": "2027-06-06",
+      "end": "2027-06-06",
+      "type": "religious",
+      "status": "estimated",
+      "source": "ae-uae-portal",
+      "rule": "1 Muharram",
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "رأس السنة الهجرية"
+      }
+    },
+    {
+      "id": "ae-2027-mawlid",
+      "country": "AE",
+      "start": "2027-08-14",
+      "end": "2027-08-14",
+      "type": "religious",
+      "status": "estimated",
+      "source": "ae-uae-portal",
+      "rule": "12 Rabi al-Awwal",
+      "name": {
+        "en": "Prophet's Birthday",
+        "ar": "المولد النبوي الشريف"
+      }
+    },
+    {
+      "id": "ae-2027-national",
+      "country": "AE",
+      "start": "2027-12-02",
+      "end": "2027-12-03",
+      "type": "national",
+      "status": "fixed",
+      "source": "ae-uae-portal",
+      "name": {
+        "en": "National Day",
+        "ar": "عيد الاتحاد"
+      }
+    }
+  ],
+  "breaks": [
+    {
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "days": 3,
+      "holidays": [
+        "ae-2027-newyear"
+      ]
+    },
+    {
+      "start": "2027-03-06",
+      "end": "2027-03-11",
+      "days": 6,
+      "holidays": [
+        "ae-2027-fitr"
+      ]
+    },
+    {
+      "start": "2027-05-15",
+      "end": "2027-05-18",
+      "days": 4,
+      "holidays": [
+        "ae-2027-adha"
+      ]
+    },
+    {
+      "start": "2027-12-02",
+      "end": "2027-12-05",
+      "days": 4,
+      "holidays": [
+        "ae-2027-national"
+      ]
+    }
+  ],
+  "daysOff": 13
+}

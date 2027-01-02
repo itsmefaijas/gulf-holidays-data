@@ -58,4 +58,4 @@ Always check official announcements before booking travel or planning staff leav
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
